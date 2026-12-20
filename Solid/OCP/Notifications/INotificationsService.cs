@@ -6,6 +6,7 @@ namespace Solid.OCP.Notifications
 {
     internal interface INotificationsService
     {
+        string NotificationName { get; }
         void Notify();
     }
 }

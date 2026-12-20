@@ -10,7 +10,7 @@ namespace Solid.OCP.Notifications
         {
             foreach(var channel in channels)
             {
-                if(user.EnabledChannels.Contains(channel.GetType().Name))
+                if(user.EnabledChannels.Contains(channel.NotificationName))
                 {
                     channel.Notify();
                 }
