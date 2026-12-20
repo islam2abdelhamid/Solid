@@ -8,9 +8,9 @@ namespace Solid.OCP.Notifications
     {
         public string NotificationName => "SMS";
 
-        public void Notify()
+        public void Notify(string message)
         {
-            Console.WriteLine("SMS NotificationsService");
+            Console.WriteLine($"SMS NotificationsService {message}");
         }
     }
 }

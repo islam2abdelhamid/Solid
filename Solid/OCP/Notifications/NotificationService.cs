@@ -12,7 +12,7 @@ namespace Solid.OCP.Notifications
             {
                 if(user.EnabledChannels.Contains(channel.NotificationName))
                 {
-                    channel.Notify();
+                    channel.Notify(message);
                 }
             }
          

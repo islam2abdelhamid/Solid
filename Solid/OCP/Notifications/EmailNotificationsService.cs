@@ -8,9 +8,9 @@ namespace Solid.OCP.Notifications
     {
         public string NotificationName => "Email";
 
-        public void Notify()
+        public void Notify(string message)
         {
-            Console.WriteLine("Email Notifications");
+            Console.WriteLine($"Email Notifications {message}");
         }
     }
 }
