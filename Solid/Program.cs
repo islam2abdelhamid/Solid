@@ -14,7 +14,7 @@ var user = new User
     Email = "islam@gmail.com",
     Name = "Islam",
     PhoneNumber = "+20100569445",
-    EnabledChannels = [NotificationType.Email.ToString(), NotificationType.SMS.ToString()]
+    EnabledChannels = [NotificationType.Email, NotificationType.SMS]
 };
 
 var serviceProvider = services.BuildServiceProvider();

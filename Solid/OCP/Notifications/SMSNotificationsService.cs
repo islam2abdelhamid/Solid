@@ -7,7 +7,7 @@ namespace Solid.OCP.Notifications
 {
     internal class SMSNotificationsService : INotificationsService
     {
-        public string NotificationName => NotificationType.SMS.ToString();
+        public NotificationType NotificationName => NotificationType.SMS;
 
         public void Notify(string message)
         {

@@ -7,7 +7,7 @@ namespace Solid.OCP.Notifications
 {
     internal class WhatsAppNotificationsService : INotificationsService
     {
-        public string NotificationName => NotificationType.Whatsapp.ToString();
+        public NotificationType NotificationName => NotificationType.Whatsapp;
 
         public void Notify(string message)
         {

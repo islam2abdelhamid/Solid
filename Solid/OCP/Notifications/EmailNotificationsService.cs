@@ -7,7 +7,7 @@ namespace Solid.OCP.Notifications
 {
     internal class EmailNotificationsService : INotificationsService
     {
-        public string NotificationName => NotificationType.Email.ToString();
+        public NotificationType NotificationName => NotificationType.Email;
 
         public void Notify(string message)
         {

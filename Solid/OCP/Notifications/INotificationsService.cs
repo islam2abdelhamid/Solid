@@ -1,4 +1,5 @@
-﻿using System;
+﻿using Solid.Shared;
+using System;
 using System.Collections.Generic;
 using System.Text;
 
@@ -6,7 +7,7 @@ namespace Solid.OCP.Notifications
 {
     internal interface INotificationsService
     {
-        string NotificationName { get; }
+        NotificationType NotificationName { get; }
         void Notify(string message);
     }
 }

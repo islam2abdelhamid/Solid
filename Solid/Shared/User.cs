@@ -12,6 +12,6 @@ namespace Solid.Shared
 
         public required string PhoneNumber { get; set; }
 
-        public HashSet<string> EnabledChannels { get; set; } = [];
+        public HashSet<NotificationType> EnabledChannels { get; set; } = [];
     }
 }
