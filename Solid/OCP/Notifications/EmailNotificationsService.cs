@@ -1,4 +1,5 @@
-﻿using System;
+﻿using Solid.Shared;
+using System;
 using System.Collections.Generic;
 using System.Text;
 
@@ -6,7 +7,7 @@ namespace Solid.OCP.Notifications
 {
     internal class EmailNotificationsService : INotificationsService
     {
-        public string NotificationName => "Email";
+        public string NotificationName => NotificationType.Email.ToString();
 
         public void Notify(string message)
         {
